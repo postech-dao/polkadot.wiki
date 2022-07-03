@@ -2,9 +2,11 @@
 
 ### 0. 디스코드에 사소한 것이라도 질문하자. **Polkadot 채널 AMA 쓰레드**를 적극적으로 활용
 
-### 1. [폴카닷 스마트 컨트랙트 공식 튜토리얼](https://docs.substrate.io/tutorials/smart-contracts/develop-contract/)을 따라해보자.
+### 1. 폴카닷 스마트 컨트랙트 공식 튜토리얼을 따라해보자.
+[폴카닷 스마트 컨트랙트 공식 튜토리얼 링크](https://docs.substrate.io/tutorials/smart-contracts/develop-contract/)
 
-### 2. [스마트컨트랙트 example 코드](https://github.com/paritytech/ink/tree/master/examples)를 보면서 추가로 더 공부해보자
+### 2. 스마트컨트랙트 example 코드를 보면서 추가로 더 공부해보자
+[폴카닷 스마트컨트랙트 examples 링크](https://github.com/paritytech/ink/tree/master/examples)
 
 ### 3. 하다가 모르는 것이 생긴다면 공식 문서와 자료를 적극적으로 활용하고 이해해보자.
 - [Rust 공식 문서 - 번역본](https://rinthel.github.io/rust-lang-book-ko/)
