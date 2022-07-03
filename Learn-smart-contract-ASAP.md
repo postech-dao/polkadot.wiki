@@ -20,3 +20,4 @@
 
 ### 4. 공식문서에서 스마트컨트랙트 개발에 도움이 될만한 키워드
 struct, impl, references(가장 중요) // ownership, trait, enum, match(조금 중요) // generic type (알아두면 좋음)
+C++(객체 수업)을 배우셨다면 위 키워드 중심으로 rust 공식 문서 한번 훑어보면 이해가 가실 듯
