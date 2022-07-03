@@ -2,6 +2,8 @@ Welcome to the polkadot wiki!
 
 
 # Polkadot
+## 폴카닷에 대해 간단히 정리한 자료(by 이진우)
+[Polkadot_Summary.pdf](https://github.com/postech-dao/polkadot/files/9035120/Polkadot_Summary.pdf)
 
 ## 스마트 컨트랙트 공부 가장 빠르게 하는 방법
 https://github.com/postech-dao/polkadot/wiki/Learn-smart-contract-ASAP
