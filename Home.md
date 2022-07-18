@@ -18,4 +18,4 @@ https://github.com/postech-dao/polkadot/wiki/Deploy-&-test-my-smart-contract-cod
 <br/>
 [220711](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_11)
 <br/>
-[220718](https://github.com/postech-dao/polkadot/wiki/220718)
+[220718](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_18)
