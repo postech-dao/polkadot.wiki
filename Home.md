@@ -14,9 +14,11 @@ https://github.com/postech-dao/polkadot/wiki/Learn-smart-contract-ASAP
 https://github.com/postech-dao/polkadot/wiki/Deploy-&-test-my-smart-contract-code-ASAP
 
 ## Meeting minutes
+<7월>
 [220703](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_03)
 [220711](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_11)
 [220718](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_18)
 [220725](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_07_25)
 <br/>
-[220801]()
+<8월>
+[220801](https://github.com/postech-dao/polkadot/wiki/%5BMeeting-minutes%5D-2022_08_01)
