@@ -2,8 +2,10 @@ Welcome to the polkadot wiki!
 ### PDAO 테스트 계정 
 #### 1. ROCOCO mnemonic(sr25519): where sign course conduct include wide because skull boss slice close tomorrow
 #### 2. SHIBUYA mnemonic(sr25519): acoustic satisfy keen evidence hat citizen version magic nuclear misery invest tag
-### simple_counter address in Rococo-Contracts: 5DDD98nuSmshMy1RjFCoM4vy44VqU5EdgVPJHagmefpMGkr5
- 
+### simple_counter address
+#### Rococo-contracts: 5DDD98nuSmshMy1RjFCoM4vy44VqU5EdgVPJHagmefpMGkr5
+#### Shibuya: Xt1CVcr4nTd3oKrPk85xJWLTCMwGZa6KyxGo2kTGf2NjzLf
+
 # Polkadot
 ## 폴카닷에 대해 간단히 정리한 자료(by 이진우)
 [Polkadot_Summary.pdf](https://github.com/postech-dao/polkadot/files/9035120/Polkadot_Summary.pdf)
