@@ -1,6 +1,6 @@
 Welcome to the polkadot wiki!
-PDAO 테스트 계정 mnemonic(sr25519): where sign course conduct include wide because skull boss slice close tomorrow
-simple_counter address in Rococo-Contracts: 5DDD98nuSmshMy1RjFCoM4vy44VqU5EdgVPJHagmefpMGkr5
+### PDAO 테스트 계정 mnemonic(sr25519): where sign course conduct include wide because skull boss slice close tomorrow
+### simple_counter address in Rococo-Contracts: 5DDD98nuSmshMy1RjFCoM4vy44VqU5EdgVPJHagmefpMGkr5
  
 # Polkadot
 ## 폴카닷에 대해 간단히 정리한 자료(by 이진우)
