@@ -1,5 +1,7 @@
 Welcome to the polkadot wiki!
-### PDAO 테스트 계정 mnemonic(sr25519): where sign course conduct include wide because skull boss slice close tomorrow
+### PDAO 테스트 계정 
+#### 1. ROCOCO mnemonic(sr25519): where sign course conduct include wide because skull boss slice close tomorrow
+#### 2. SHIBUYA mnemonic(sr25519): acoustic satisfy keen evidence hat citizen version magic nuclear misery invest tag
 ### simple_counter address in Rococo-Contracts: 5DDD98nuSmshMy1RjFCoM4vy44VqU5EdgVPJHagmefpMGkr5
  
 # Polkadot
